@@ -7,139 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 20:02:19 +0000</lastBuildDate>
-    <item>
-      <title>[alexmichael]Claude Fable 5.2 made this entire video from scratch, writing Python to control Blender 🤯</title>
-      <link>https://x.com/alexmichael/status/2119876626179870838</link>
-      <description>Claude Fable 5.2 made this entire video from scratch, writing Python to control Blender 🤯</description>
-      <guid isPermaLink="false">https://x.com/alexmichael/status/2119876626179870838</guid>
-      <pubDate>Mon, 09 Nov 2026 19:35:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>[OpenAIDevs]You can now connect multiple local computers to the same dot and choose which one it uses for a task.</title>
-      <link>https://x.com/OpenAIDevs/status/2119883176726409645</link>
-      <description>You can now connect multiple local computers to the same dot and choose which one it uses for a task.</description>
-      <guid isPermaLink="false">https://x.com/OpenAIDevs/status/2119883176726409645</guid>
-      <pubDate>Mon, 09 Nov 2026 20:01:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>[KITP_UCSB]Statement #3 of Yang-Mills Group, scientific collaboration shepherding AI result on existence of quantum chromodynamics &amp; completions of the Standard Model, including subproblem proving the existence of the Quantum Yang-Mills theory.</title>
-      <link>https://x.com/KITP_UCSB/status/2119884784738705502</link>
-      <description>Statement #3 of Yang-Mills Group, scientific collaboration shepherding AI result on existence of quantum chromodynamics &amp; completions of the Standard Model, including subproblem proving the existence of the Quantum Yang-Mills theory.</description>
-      <guid isPermaLink="false">https://x.com/KITP_UCSB/status/2119884784738705502</guid>
-      <pubDate>Mon, 09 Nov 2026 20:08:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Polymarket]JUST IN: Anthropic signs $3.4 billion deal to power AI data centers with natural gas generators, bypassing traditional electricity grids.</title>
-      <link>https://x.com/Polymarket/status/2119904972385157458</link>
-      <description>JUST IN: Anthropic signs $3.4 billion deal to power AI data centers with natural gas generators, bypassing traditional electricity grids.</description>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2119904972385157458</guid>
-      <pubDate>Mon, 09 Nov 2026 21:28:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>[MandelDuck]Seinfeld AI: George also enjoys the "chinese" models 😜🇨🇳🕵️</title>
-      <link>https://x.com/MandelDuck/status/2119914698678165720</link>
-      <description>Seinfeld AI: George also enjoys the "chinese" models 😜🇨🇳🕵️</description>
-      <guid isPermaLink="false">https://x.com/MandelDuck/status/2119914698678165720</guid>
-      <pubDate>Mon, 09 Nov 2026 22:07:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>[TheDailyMao]Anthropic now plans to push for govts to require firmware level locks on Western GPUs that prevent "unapproved" (Chinese open-source) models from being run on them, in the name of "AI safety" and "national security."</title>
-      <link>https://x.com/TheDailyMao/status/2119916784845455441</link>
-      <description>Anthropic now plans to push for govts to require firmware level locks on Western GPUs that prevent "unapproved" (Chinese open-source) models from being run on them, in the name of "AI safety" and "national security."</description>
-      <guid isPermaLink="false">https://x.com/TheDailyMao/status/2119916784845455441</guid>
-      <pubDate>Mon, 09 Nov 2026 22:15:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>[ChrisGPT]This Anthropic engineer made this insane first person shooter!</title>
-      <link>https://x.com/ChrisGPT/status/2119919053708144817</link>
-      <description>This Anthropic engineer made this insane first person shooter!</description>
-      <guid isPermaLink="false">https://x.com/ChrisGPT/status/2119919053708144817</guid>
-      <pubDate>Mon, 09 Nov 2026 22:24:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>[austinnasso]It’s all about AI dating coaches these days</title>
-      <link>https://x.com/austinnasso/status/2119925237869633553</link>
-      <description>It’s all about AI dating coaches these days</description>
-      <guid isPermaLink="false">https://x.com/austinnasso/status/2119925237869633553</guid>
-      <pubDate>Mon, 09 Nov 2026 22:48:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Polymarket]JUST IN: FDA now requires all GLP-1 weight-loss drugs to carry warnings about a rare eye condition that can cause “permanent blindness” in one eye.</title>
-      <link>https://x.com/Polymarket/status/2119942746672603501</link>
-      <description>JUST IN: FDA now requires all GLP-1 weight-loss drugs to carry warnings about a rare eye condition that can cause “permanent blindness” in one eye.</description>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2119942746672603501</guid>
-      <pubDate>Mon, 09 Nov 2026 23:58:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Polymarket]JUST IN: Trump reveals he may pardon late MLB legend Pete Rose, saying he endured “40 years of hell” over his gambling scandal.</title>
-      <link>https://x.com/Polymarket/status/2119946566635065758</link>
-      <description>JUST IN: Trump reveals he may pardon late MLB legend Pete Rose, saying he endured “40 years of hell” over his gambling scandal.</description>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2119946566635065758</guid>
-      <pubDate>Tue, 10 Nov 2026 00:13:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Polymarket]JUST IN: Retatrutide FDA approval forecast:</title>
-      <link>https://x.com/Polymarket/status/2119946715159781683</link>
-      <description>JUST IN: Retatrutide FDA approval forecast:</description>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2119946715159781683</guid>
-      <pubDate>Tue, 10 Nov 2026 00:14:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Polymarket]JUST IN: Trump pardon forecast:</title>
-      <link>https://x.com/Polymarket/status/2119948593096167831</link>
-      <description>JUST IN: Trump pardon forecast:</description>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2119948593096167831</guid>
-      <pubDate>Tue, 10 Nov 2026 00:21:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Polymarket]JUST IN: Nate Silver declares the 2028 Democratic presidential nomination could be the “most valuable nomination of all time.”</title>
-      <link>https://x.com/Polymarket/status/2119949170937356405</link>
-      <description>JUST IN: Nate Silver declares the 2028 Democratic presidential nomination could be the “most valuable nomination of all time.”</description>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2119949170937356405</guid>
-      <pubDate>Tue, 10 Nov 2026 00:24:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Polymarket]JUST IN: 27% chance Ossoff is the nominee.</title>
-      <link>https://x.com/Polymarket/status/2119949299391860810</link>
-      <description>JUST IN: 27% chance Ossoff is the nominee.</description>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2119949299391860810</guid>
-      <pubDate>Tue, 10 Nov 2026 00:24:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Polymarket]JUST IN: 87-year-old Democrat Senfronia Thompson is reportedly set to become the first woman &amp; first African American to serve as Speaker of the Texas House.</title>
-      <link>https://x.com/Polymarket/status/2119952581006909472</link>
-      <description>JUST IN: 87-year-old Democrat Senfronia Thompson is reportedly set to become the first woman &amp; first African American to serve as Speaker of the Texas House.</description>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2119952581006909472</guid>
-      <pubDate>Tue, 10 Nov 2026 00:37:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Polymarket]JUST IN: Florida chimpanzee sanctuary uses drone to deliver food and blankets to a stranded chimp after severe flooding cuts off access to its enclosure.</title>
-      <link>https://x.com/Polymarket/status/2119958590207504885</link>
-      <description>JUST IN: Florida chimpanzee sanctuary uses drone to deliver food and blankets to a stranded chimp after severe flooding cuts off access to its enclosure.</description>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2119958590207504885</guid>
-      <pubDate>Tue, 10 Nov 2026 01:01:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Polymarket]JUST IN: MrBeast reveals he has recreated “The Hunger Games” in real life for an upcoming video.</title>
-      <link>https://x.com/Polymarket/status/2119961517705810317</link>
-      <description>JUST IN: MrBeast reveals he has recreated “The Hunger Games” in real life for an upcoming video.</description>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2119961517705810317</guid>
-      <pubDate>Tue, 10 Nov 2026 01:13:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>[aaduop18]→ AI agents now start over 40% of pull requests.
-→ TypeScript continues to lead in popularity.
-→ Python is seeing massive adoption.
-→ Developers are experimenting with multiple AI models.</title>
-      <link>https://x.com/aaduop18/status/2120018736531075393</link>
-      <description>→ AI agents now start over 40% of pull requests.
-→ TypeScript continues to lead in popularity.
-→ Python is seeing massive adoption.
-→ Developers are experimenting with multiple AI models.</description>
-      <guid isPermaLink="false">https://x.com/aaduop18/status/2120018736531075393</guid>
-      <pubDate>Tue, 10 Nov 2026 05:00:29 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 30 Nov 2026 06:47:59 +0000</lastBuildDate>
     <item>
       <title>[milan_milanovic]AI, ML and Data Engineering Trends Report by InfoQ is out
 
@@ -289,6 +157,21 @@ Where have the AI maximalists gone? Have they finally discovered the intelligenc
       <pubDate>Tue, 10 Nov 2026 17:26:57 +0000</pubDate>
     </item>
     <item>
+      <title>[OpenAI]You can also publish a Business Agent to help people explore what you offer.
+
+Customers can ask questions, compare products, and find what fits their needs using information you provide from your business—all in a clearly labeled conversation, separate from ChatGPT’s independent answers.
+
+Available to eligible ecommerce and online service businesses in the U.S.</title>
+      <link>https://x.com/OpenAI/status/2120216594244849690</link>
+      <description>You can also publish a Business Agent to help people explore what you offer.
+
+Customers can ask questions, compare products, and find what fits their needs using information you provide from your business—all in a clearly labeled conversation, separate from ChatGPT’s independent answers.
+
+Available to eligible ecommerce and online service businesses in the U.S.</description>
+      <guid isPermaLink="false">https://x.com/OpenAI/status/2120216594244849690</guid>
+      <pubDate>Tue, 10 Nov 2026 18:06:42 +0000</pubDate>
+    </item>
+    <item>
       <title>[OpenAI]Now in beta: Businesses in ChatGPT.
 
 Claim your business, manage your information, and get insights on how people engage with you.
@@ -305,21 +188,6 @@ Eligible businesses can also build a Business Agent to answer customers’ quest
 
 https://openai.com/index/introducing-businesses-chatgpt/</description>
       <guid isPermaLink="false">https://x.com/OpenAI/status/2120216592395174382</guid>
-      <pubDate>Tue, 10 Nov 2026 18:06:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>[OpenAI]You can also publish a Business Agent to help people explore what you offer.
-
-Customers can ask questions, compare products, and find what fits their needs using information you provide from your business—all in a clearly labeled conversation, separate from ChatGPT’s independent answers.
-
-Available to eligible ecommerce and online service businesses in the U.S.</title>
-      <link>https://x.com/OpenAI/status/2120216594244849690</link>
-      <description>You can also publish a Business Agent to help people explore what you offer.
-
-Customers can ask questions, compare products, and find what fits their needs using information you provide from your business—all in a clearly labeled conversation, separate from ChatGPT’s independent answers.
-
-Available to eligible ecommerce and online service businesses in the U.S.</description>
-      <guid isPermaLink="false">https://x.com/OpenAI/status/2120216594244849690</guid>
       <pubDate>Tue, 10 Nov 2026 18:06:42 +0000</pubDate>
     </item>
     <item>
@@ -2356,13 +2224,6 @@ like, repost and subscribe for more AI comedy videos!</description>
       <pubDate>Tue, 17 Nov 2026 14:57:07 +0000</pubDate>
     </item>
     <item>
-      <title>[OpenAI]GPT-6.2 Astra—a frontier model built for your hardest projects. It sets new highs on evals across professional work and scientific research at less than a third of the cost per task of GPT‑6 Astra. You’ll see the difference in things like slideshows, websites, and 3D designs.</title>
-      <link>https://x.com/OpenAI/status/2122750126297161811</link>
-      <description>GPT-6.2 Astra—a frontier model built for your hardest projects. It sets new highs on evals across professional work and scientific research at less than a third of the cost per task of GPT‑6 Astra. You’ll see the difference in things like slideshows, websites, and 3D designs.</description>
-      <guid isPermaLink="false">https://x.com/OpenAI/status/2122750126297161811</guid>
-      <pubDate>Tue, 17 Nov 2026 17:54:03 +0000</pubDate>
-    </item>
-    <item>
       <title>[OpenAI]Some of you have been asking very politely. Some of you have just been asking. GPT-6.2 Astra and Sol are now available. Super efficient and built to perform where it counts—the real world. https://openai.com/index/introducing-gpt-6-2-astra-sol</title>
       <link>https://x.com/OpenAI/status/2122750124543926515</link>
       <description>Some of you have been asking very politely. Some of you have just been asking. GPT-6.2 Astra and Sol are now available. Super efficient and built to perform where it counts—the real world. https://openai.com/index/introducing-gpt-6-2-astra-sol</description>
@@ -2370,10 +2231,17 @@ like, repost and subscribe for more AI comedy videos!</description>
       <pubDate>Tue, 17 Nov 2026 17:54:03 +0000</pubDate>
     </item>
     <item>
-      <title>[OpenAI]Take GPT-6.2 Astra for a test drive. It brings greater accuracy to real-world engineering work and stronger visual reasoning for websites, with better layouts, thoughtful imagery, and more intuitive design.</title>
-      <link>https://x.com/OpenAI/status/2122750131519037617</link>
-      <description>Take GPT-6.2 Astra for a test drive. It brings greater accuracy to real-world engineering work and stronger visual reasoning for websites, with better layouts, thoughtful imagery, and more intuitive design.</description>
-      <guid isPermaLink="false">https://x.com/OpenAI/status/2122750131519037617</guid>
+      <title>[OpenAI]GPT-6.2 Astra—a frontier model built for your hardest projects. It sets new highs on evals across professional work and scientific research at less than a third of the cost per task of GPT‑6 Astra. You’ll see the difference in things like slideshows, websites, and 3D designs.</title>
+      <link>https://x.com/OpenAI/status/2122750126297161811</link>
+      <description>GPT-6.2 Astra—a frontier model built for your hardest projects. It sets new highs on evals across professional work and scientific research at less than a third of the cost per task of GPT‑6 Astra. You’ll see the difference in things like slideshows, websites, and 3D designs.</description>
+      <guid isPermaLink="false">https://x.com/OpenAI/status/2122750126297161811</guid>
+      <pubDate>Tue, 17 Nov 2026 17:54:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[OpenAI]GPT-6.2 Sol—an efficient and versatile model for everyday work. It powers through multistep agentic workflows, writes clearly and naturally, and is intuitive to collaborate with. Many OpenAI employees use GPT-6.2 Sol as their go-to model across technical and non-technical work.</title>
+      <link>https://x.com/OpenAI/status/2122750128176222464</link>
+      <description>GPT-6.2 Sol—an efficient and versatile model for everyday work. It powers through multistep agentic workflows, writes clearly and naturally, and is intuitive to collaborate with. Many OpenAI employees use GPT-6.2 Sol as their go-to model across technical and non-technical work.</description>
+      <guid isPermaLink="false">https://x.com/OpenAI/status/2122750128176222464</guid>
       <pubDate>Tue, 17 Nov 2026 17:54:04 +0000</pubDate>
     </item>
     <item>
@@ -2384,24 +2252,24 @@ like, repost and subscribe for more AI comedy videos!</description>
       <pubDate>Tue, 17 Nov 2026 17:54:04 +0000</pubDate>
     </item>
     <item>
-      <title>[OpenAI]GPT-6.2 Sol—an efficient and versatile model for everyday work. It powers through multistep agentic workflows, writes clearly and naturally, and is intuitive to collaborate with. Many OpenAI employees use GPT-6.2 Sol as their go-to model across technical and non-technical work.</title>
-      <link>https://x.com/OpenAI/status/2122750128176222464</link>
-      <description>GPT-6.2 Sol—an efficient and versatile model for everyday work. It powers through multistep agentic workflows, writes clearly and naturally, and is intuitive to collaborate with. Many OpenAI employees use GPT-6.2 Sol as their go-to model across technical and non-technical work.</description>
-      <guid isPermaLink="false">https://x.com/OpenAI/status/2122750128176222464</guid>
+      <title>[OpenAI]Take GPT-6.2 Astra for a test drive. It brings greater accuracy to real-world engineering work and stronger visual reasoning for websites, with better layouts, thoughtful imagery, and more intuitive design.</title>
+      <link>https://x.com/OpenAI/status/2122750131519037617</link>
+      <description>Take GPT-6.2 Astra for a test drive. It brings greater accuracy to real-world engineering work and stronger visual reasoning for websites, with better layouts, thoughtful imagery, and more intuitive design.</description>
+      <guid isPermaLink="false">https://x.com/OpenAI/status/2122750131519037617</guid>
       <pubDate>Tue, 17 Nov 2026 17:54:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>[OpenAI]Starting today, GPT-6.2 Astra and Sol are available in ChatGPT Work and Codex for Plus, Pro, Enterprise, and Edu users. Pro 500 subscribers can use Ultrafast with either model. For the first time, we’re also bringing Ultrafast to Pro 200 subscribers, starting with GPT-6.2 Sol. Developers can access gpt-6.2-astra and gpt-6.2-sol in the OpenAI API, with Ultrafast available.</title>
-      <link>https://x.com/OpenAI/status/2122750135608528984</link>
-      <description>Starting today, GPT-6.2 Astra and Sol are available in ChatGPT Work and Codex for Plus, Pro, Enterprise, and Edu users. Pro 500 subscribers can use Ultrafast with either model. For the first time, we’re also bringing Ultrafast to Pro 200 subscribers, starting with GPT-6.2 Sol. Developers can access gpt-6.2-astra and gpt-6.2-sol in the OpenAI API, with Ultrafast available.</description>
-      <guid isPermaLink="false">https://x.com/OpenAI/status/2122750135608528984</guid>
-      <pubDate>Tue, 17 Nov 2026 17:54:05 +0000</pubDate>
     </item>
     <item>
       <title>[OpenAI]GPT-6.2 Astra is our most capable model ever for cyber. It jumps 22 points over GPT-6 Astra on ExploitBench Internal Port. Due to increased capabilities, we’re launching GPT‑6.2 Astra and Sol with tighter safeguards for higher-risk cybersecurity assistance. We are working to bring these models to Daybreak so approved defenders can access them with reduced refusals.</title>
       <link>https://x.com/OpenAI/status/2122750133133791592</link>
       <description>GPT-6.2 Astra is our most capable model ever for cyber. It jumps 22 points over GPT-6 Astra on ExploitBench Internal Port. Due to increased capabilities, we’re launching GPT‑6.2 Astra and Sol with tighter safeguards for higher-risk cybersecurity assistance. We are working to bring these models to Daybreak so approved defenders can access them with reduced refusals.</description>
       <guid isPermaLink="false">https://x.com/OpenAI/status/2122750133133791592</guid>
+      <pubDate>Tue, 17 Nov 2026 17:54:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>[OpenAI]Starting today, GPT-6.2 Astra and Sol are available in ChatGPT Work and Codex for Plus, Pro, Enterprise, and Edu users. Pro 500 subscribers can use Ultrafast with either model. For the first time, we’re also bringing Ultrafast to Pro 200 subscribers, starting with GPT-6.2 Sol. Developers can access gpt-6.2-astra and gpt-6.2-sol in the OpenAI API, with Ultrafast available.</title>
+      <link>https://x.com/OpenAI/status/2122750135608528984</link>
+      <description>Starting today, GPT-6.2 Astra and Sol are available in ChatGPT Work and Codex for Plus, Pro, Enterprise, and Edu users. Pro 500 subscribers can use Ultrafast with either model. For the first time, we’re also bringing Ultrafast to Pro 200 subscribers, starting with GPT-6.2 Sol. Developers can access gpt-6.2-astra and gpt-6.2-sol in the OpenAI API, with Ultrafast available.</description>
+      <guid isPermaLink="false">https://x.com/OpenAI/status/2122750135608528984</guid>
       <pubDate>Tue, 17 Nov 2026 17:54:05 +0000</pubDate>
     </item>
     <item>
@@ -3757,17 +3625,6 @@ T…</description>
       <pubDate>Tue, 24 Nov 2026 08:52:37 +0000</pubDate>
     </item>
     <item>
-      <title>[OpenAI]We tested that control at scales ranging from a single bond between two atoms to a protein’s overall shape. 
-
-For GPT-6.2, a prompt could identify which two atoms formed a bond between a small molecule and a protein, then ask how the rest of the molecule fit. Other prompts specified where a new protein should attach and how many coils or strands to include.</title>
-      <link>https://x.com/OpenAI/status/2125334389387366627</link>
-      <description>We tested that control at scales ranging from a single bond between two atoms to a protein’s overall shape. 
-
-For GPT-6.2, a prompt could identify which two atoms formed a bond between a small molecule and a protein, then ask how the rest of the molecule fit. Other prompts specified where a new protein should attach and how many coils or strands to include.</description>
-      <guid isPermaLink="false">https://x.com/OpenAI/status/2125334389387366627</guid>
-      <pubDate>Tue, 24 Nov 2026 21:02:59 +0000</pubDate>
-    </item>
-    <item>
       <title>[OpenAI]Scientists design proteins to develop new biotechnologies and potential medicines. The challenge is turning a goal, such as blocking a signal involved in disease, into a protein with the shape and sequence needed to do that job.
 
 This often takes many specialized models, each with limits on the instructions it can accept. A general-purpose model could let researchers guide this work in ordinary language and introduce new requirements simply by changing the prompt.</title>
@@ -3779,15 +3636,15 @@ This often takes many specialized models, each with limits on the instructions i
       <pubDate>Tue, 24 Nov 2026 21:02:59 +0000</pubDate>
     </item>
     <item>
-      <title>[OpenAI]In a separate experiment, GPT-6.2 designed new sequences for three shapes it had previously designed. 14 of 107 proteins made with the new sequences showed binding in the wet lab.
+      <title>[OpenAI]We tested that control at scales ranging from a single bond between two atoms to a protein’s overall shape. 
 
-GPT-6.2 also redesigned the parts of antibodies that grip a target. In two further laboratory experiments, 128 of 182 redesigned small antibodies and 179 of 272 redesigned antibody fragments retained binding.</title>
-      <link>https://x.com/OpenAI/status/2125334392814051724</link>
-      <description>In a separate experiment, GPT-6.2 designed new sequences for three shapes it had previously designed. 14 of 107 proteins made with the new sequences showed binding in the wet lab.
+For GPT-6.2, a prompt could identify which two atoms formed a bond between a small molecule and a protein, then ask how the rest of the molecule fit. Other prompts specified where a new protein should attach and how many coils or strands to include.</title>
+      <link>https://x.com/OpenAI/status/2125334389387366627</link>
+      <description>We tested that control at scales ranging from a single bond between two atoms to a protein’s overall shape. 
 
-GPT-6.2 also redesigned the parts of antibodies that grip a target. In two further laboratory experiments, 128 of 182 redesigned small antibodies and 179 of 272 redesigned antibody fragments retained binding.</description>
-      <guid isPermaLink="false">https://x.com/OpenAI/status/2125334392814051724</guid>
-      <pubDate>Tue, 24 Nov 2026 21:03:00 +0000</pubDate>
+For GPT-6.2, a prompt could identify which two atoms formed a bond between a small molecule and a protein, then ask how the rest of the molecule fit. Other prompts specified where a new protein should attach and how many coils or strands to include.</description>
+      <guid isPermaLink="false">https://x.com/OpenAI/status/2125334389387366627</guid>
+      <pubDate>Tue, 24 Nov 2026 21:02:59 +0000</pubDate>
     </item>
     <item>
       <title>[OpenAI]With our research partner Onava, we also tested two parts of protein design in the lab. 
@@ -3798,6 +3655,17 @@ GPT-6.2 designed the protein shapes. Specialized models filled in the rest of th
 
 GPT-6.2 designed the protein shapes. Specialized models filled in the rest of the workflow. Of 322 proteins tested, 35 showed evidence of binding, or attachment, with binders for all five targets.</description>
       <guid isPermaLink="false">https://x.com/OpenAI/status/2125334391195070471</guid>
+      <pubDate>Tue, 24 Nov 2026 21:03:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[OpenAI]In a separate experiment, GPT-6.2 designed new sequences for three shapes it had previously designed. 14 of 107 proteins made with the new sequences showed binding in the wet lab.
+
+GPT-6.2 also redesigned the parts of antibodies that grip a target. In two further laboratory experiments, 128 of 182 redesigned small antibodies and 179 of 272 redesigned antibody fragments retained binding.</title>
+      <link>https://x.com/OpenAI/status/2125334392814051724</link>
+      <description>In a separate experiment, GPT-6.2 designed new sequences for three shapes it had previously designed. 14 of 107 proteins made with the new sequences showed binding in the wet lab.
+
+GPT-6.2 also redesigned the parts of antibodies that grip a target. In two further laboratory experiments, 128 of 182 redesigned small antibodies and 179 of 272 redesigned antibody fragments retained binding.</description>
+      <guid isPermaLink="false">https://x.com/OpenAI/status/2125334392814051724</guid>
       <pubDate>Tue, 24 Nov 2026 21:03:00 +0000</pubDate>
     </item>
     <item>
@@ -4029,13 +3897,6 @@ If you’re buying, selling, or financing compute, DM us with what markets you'd
       <pubDate>Wed, 25 Nov 2026 21:12:25 +0000</pubDate>
     </item>
     <item>
-      <title>[LovePassant]It’s all them ai resumes lol</title>
-      <link>https://x.com/LovePassant/status/2125699537121800268</link>
-      <description>It’s all them ai resumes lol</description>
-      <guid isPermaLink="false">https://x.com/LovePassant/status/2125699537121800268</guid>
-      <pubDate>Wed, 25 Nov 2026 21:13:57 +0000</pubDate>
-    </item>
-    <item>
       <title>[LiebermanAustin]This huge.
 
 There’s now a prediction market for one of the most important inputs of the AI economy</title>
@@ -4044,6 +3905,13 @@ There’s now a prediction market for one of the most important inputs of the AI
 
 There’s now a prediction market for one of the most important inputs of the AI economy</description>
       <guid isPermaLink="false">https://x.com/LiebermanAustin/status/2125699536744022200</guid>
+      <pubDate>Wed, 25 Nov 2026 21:13:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[LovePassant]It’s all them ai resumes lol</title>
+      <link>https://x.com/LovePassant/status/2125699537121800268</link>
+      <description>It’s all them ai resumes lol</description>
+      <guid isPermaLink="false">https://x.com/LovePassant/status/2125699537121800268</guid>
       <pubDate>Wed, 25 Nov 2026 21:13:57 +0000</pubDate>
     </item>
     <item>
@@ -4270,27 +4138,6 @@ https://polymarket.com/event/will-tesla-sell-a-cybercab-for-30k-or-less-in-2026/
       <pubDate>Thu, 26 Nov 2026 21:02:46 +0000</pubDate>
     </item>
     <item>
-      <title>[jeff_barker_rei]Steal this matrix for deciding what to hand to AI.
-
-Ask two things about the task: How complex is it? How repetitive is it?
-
-- Repeats a lot and simple? Hand it to AI
-- Rare and complex? keep it yourself
-- Repeats a lot and complex? AI assists, you approve
-- Rare and simple? Your call, let AI give you options and pick one.</title>
-      <link>https://x.com/jeff_barker_rei/status/2126059111263694961</link>
-      <description>Steal this matrix for deciding what to hand to AI.
-
-Ask two things about the task: How complex is it? How repetitive is it?
-
-- Repeats a lot and simple? Hand it to AI
-- Rare and complex? keep it yourself
-- Repeats a lot and complex? AI assists, you approve
-- Rare and simple? Your call, let AI give you options and pick one.</description>
-      <guid isPermaLink="false">https://x.com/jeff_barker_rei/status/2126059111263694961</guid>
-      <pubDate>Thu, 26 Nov 2026 21:02:47 +0000</pubDate>
-    </item>
-    <item>
       <title>[DefiMind_AI]72 HOURS. $200 DEPLOYED. $45 PROFIT.
 
 AI-driven trading. Measurable performance.
@@ -4343,6 +4190,27 @@ Our focus is on development, not editing. 👀
 
 #DefiMind #DeFi #AITrading #Crypto #AIAgents</description>
       <guid isPermaLink="false">https://x.com/DefiMind_AI/status/2126059114530816228</guid>
+      <pubDate>Thu, 26 Nov 2026 21:02:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>[jeff_barker_rei]Steal this matrix for deciding what to hand to AI.
+
+Ask two things about the task: How complex is it? How repetitive is it?
+
+- Repeats a lot and simple? Hand it to AI
+- Rare and complex? keep it yourself
+- Repeats a lot and complex? AI assists, you approve
+- Rare and simple? Your call, let AI give you options and pick one.</title>
+      <link>https://x.com/jeff_barker_rei/status/2126059111263694961</link>
+      <description>Steal this matrix for deciding what to hand to AI.
+
+Ask two things about the task: How complex is it? How repetitive is it?
+
+- Repeats a lot and simple? Hand it to AI
+- Rare and complex? keep it yourself
+- Repeats a lot and complex? AI assists, you approve
+- Rare and simple? Your call, let AI give you options and pick one.</description>
+      <guid isPermaLink="false">https://x.com/jeff_barker_rei/status/2126059111263694961</guid>
       <pubDate>Thu, 26 Nov 2026 21:02:47 +0000</pubDate>
     </item>
     <item>
@@ -4840,11 +4708,25 @@ The network still refers to it as Artificial Intelligence.</description>
       <pubDate>Sun, 29 Nov 2026 05:14:00 +0000</pubDate>
     </item>
     <item>
+      <title>[justinsuntron]A moment from my Closing Fireside with Felix of @TrustWallet and @AltcoinDaily at #BinanceBlockchainWeek.</title>
+      <link>https://x.com/justinsuntron/status/2126973417312366745</link>
+      <description>A moment from my Closing Fireside with Felix of @TrustWallet and @AltcoinDaily at #BinanceBlockchainWeek.</description>
+      <guid isPermaLink="false">https://x.com/justinsuntron/status/2126973417312366745</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:54 +0000</pubDate>
+    </item>
+    <item>
       <title>[GoogleAIStudio]What are you building with Gemini 4 Neon this weekend?</title>
       <link>https://x.com/GoogleAIStudio/status/2127068635894030460</link>
       <description>What are you building with Gemini 4 Neon this weekend?</description>
       <guid isPermaLink="false">https://x.com/GoogleAIStudio/status/2127068635894030460</guid>
       <pubDate>Sun, 29 Nov 2026 15:54:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>[WhiteHouse]Happy Sunday, patriots. 🇺🇸</title>
+      <link>https://x.com/WhiteHouse/status/2127092787883684327</link>
+      <description>Happy Sunday, patriots. 🇺🇸</description>
+      <guid isPermaLink="false">https://x.com/WhiteHouse/status/2127092787883684327</guid>
+      <pubDate>Sun, 29 Nov 2026 17:30:14 +0000</pubDate>
     </item>
     <item>
       <title>[Polymarket]BREAKING: Polls officially close in mainland Spain, with the first election results expected within an hour.</title>
@@ -4919,6 +4801,118 @@ https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026?dub_id=hD
 https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026?dub_id=hDnUUUBwvyf5LLOG</description>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2127128465233121473</guid>
       <pubDate>Sun, 29 Nov 2026 19:52:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[WhiteHouse]We got games... must've lost the nomination in the mail.  https://www.whitehouse.gov/arcade/ 👾</title>
+      <link>https://x.com/WhiteHouse/status/2127182099723571495</link>
+      <description>We got games... must've lost the nomination in the mail.  https://www.whitehouse.gov/arcade/ 👾</description>
+      <guid isPermaLink="false">https://x.com/WhiteHouse/status/2127182099723571495</guid>
+      <pubDate>Sun, 29 Nov 2026 23:25:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Polymarket]BREAKING: 96% chance nothing happens in 2026.</title>
+      <link>https://x.com/Polymarket/status/2127186868840063390</link>
+      <description>BREAKING: 96% chance nothing happens in 2026.</description>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2127186868840063390</guid>
+      <pubDate>Sun, 29 Nov 2026 23:44:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Polymarket]JUST IN: Trump celebrates Spanish election results as “great news” after Socialist PM Pedro Sánchez’s defeat.</title>
+      <link>https://x.com/Polymarket/status/2127199362996752396</link>
+      <description>JUST IN: Trump celebrates Spanish election results as “great news” after Socialist PM Pedro Sánchez’s defeat.</description>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2127199362996752396</guid>
+      <pubDate>Mon, 30 Nov 2026 00:33:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>[WhiteHouse]RT @RapidResponse47: WATCH IN FULL: President Donald J. Trump speaks to reporters after returning to the White House earlier this afternoon…</title>
+      <link>https://x.com/WhiteHouse/status/2127207949378388186</link>
+      <description>RT @RapidResponse47: WATCH IN FULL: President Donald J. Trump speaks to reporters after returning to the White House earlier this afternoon…</description>
+      <guid isPermaLink="false">https://x.com/WhiteHouse/status/2127207949378388186</guid>
+      <pubDate>Mon, 30 Nov 2026 01:07:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Polymarket]JUST IN: Trump calls Jensen Huang brilliant, “like Babe Ruth of the Yankees.”</title>
+      <link>https://x.com/Polymarket/status/2127226155694518661</link>
+      <description>JUST IN: Trump calls Jensen Huang brilliant, “like Babe Ruth of the Yankees.”</description>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2127226155694518661</guid>
+      <pubDate>Mon, 30 Nov 2026 02:20:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>[elonmusk]RT @chiggerboss: In 2013, the New York Times published a review claiming the Tesla Model S ran out of battery on a test drive and had to be…</title>
+      <link>https://x.com/elonmusk/status/2127236680138813847</link>
+      <description>RT @chiggerboss: In 2013, the New York Times published a review claiming the Tesla Model S ran out of battery on a test drive and had to be…</description>
+      <guid isPermaLink="false">https://x.com/elonmusk/status/2127236680138813847</guid>
+      <pubDate>Mon, 30 Nov 2026 03:02:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>[elonmusk]RT @SpaceX: Cygnus XL separation confirmed. The spacecraft is expected to reach the @Space_Station for capture on Tuesday, December 1 at 2…</title>
+      <link>https://x.com/elonmusk/status/2127238312217743528</link>
+      <description>RT @SpaceX: Cygnus XL separation confirmed. The spacecraft is expected to reach the @Space_Station for capture on Tuesday, December 1 at 2…</description>
+      <guid isPermaLink="false">https://x.com/elonmusk/status/2127238312217743528</guid>
+      <pubDate>Mon, 30 Nov 2026 03:08:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>[elonmusk]RT @GenericSnarky: How come MacKenzie Bezos didn't end world hunger??? She doesn't even have a company to run to distract her https://t.c…</title>
+      <link>https://x.com/elonmusk/status/2127238543772934498</link>
+      <description>RT @GenericSnarky: How come MacKenzie Bezos didn't end world hunger??? She doesn't even have a company to run to distract her https://t.c…</description>
+      <guid isPermaLink="false">https://x.com/elonmusk/status/2127238543772934498</guid>
+      <pubDate>Mon, 30 Nov 2026 03:09:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>[elonmusk]RT @MikeBenzCyber: There are 125,361 emails between USAID and EcoHealth Alliance. Does Congress really want the White House to post every s…</title>
+      <link>https://x.com/elonmusk/status/2127239491551441400</link>
+      <description>RT @MikeBenzCyber: There are 125,361 emails between USAID and EcoHealth Alliance. Does Congress really want the White House to post every s…</description>
+      <guid isPermaLink="false">https://x.com/elonmusk/status/2127239491551441400</guid>
+      <pubDate>Mon, 30 Nov 2026 03:13:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Polymarket]JUST IN: Ro Khanna revealed to have disclosed the most stock trades of any member of Congress since Jan 2025 — accounting for nearly 55% of all trades reported by House Democrats.</title>
+      <link>https://x.com/Polymarket/status/2127241670655664476</link>
+      <description>JUST IN: Ro Khanna revealed to have disclosed the most stock trades of any member of Congress since Jan 2025 — accounting for nearly 55% of all trades reported by House Democrats.</description>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2127241670655664476</guid>
+      <pubDate>Mon, 30 Nov 2026 03:21:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Polymarket]BREAKING: Massive 7.5-magnitude earthquake reportedly strikes off Alaska’s Aleutian Islands, triggering a tsunami warning.</title>
+      <link>https://x.com/Polymarket/status/2127242966968442904</link>
+      <description>BREAKING: Massive 7.5-magnitude earthquake reportedly strikes off Alaska’s Aleutian Islands, triggering a tsunami warning.</description>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2127242966968442904</guid>
+      <pubDate>Mon, 30 Nov 2026 03:27:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[elonmusk]Would be good to learn more about the Bronze Age collapse</title>
+      <link>https://x.com/elonmusk/status/2127263440658124940</link>
+      <description>Would be good to learn more about the Bronze Age collapse</description>
+      <guid isPermaLink="false">https://x.com/elonmusk/status/2127263440658124940</guid>
+      <pubDate>Mon, 30 Nov 2026 04:48:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[elonmusk]RT @SpaceX: Falcon 9’s first stage lands on the Of Course I Still Love You droneship</title>
+      <link>https://x.com/elonmusk/status/2127264060601184281</link>
+      <description>RT @SpaceX: Falcon 9’s first stage lands on the Of Course I Still Love You droneship</description>
+      <guid isPermaLink="false">https://x.com/elonmusk/status/2127264060601184281</guid>
+      <pubDate>Mon, 30 Nov 2026 04:50:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Polymarket]JUST IN: Kim Jong Un to visit China for his third meeting with Xi Jinping in just over a year.</title>
+      <link>https://x.com/Polymarket/status/2127271152586469700</link>
+      <description>JUST IN: Kim Jong Un to visit China for his third meeting with Xi Jinping in just over a year.</description>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2127271152586469700</guid>
+      <pubDate>Mon, 30 Nov 2026 05:19:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[elonmusk]RT @SpaceX: Liftoff!</title>
+      <link>https://x.com/elonmusk/status/2127292928003633354</link>
+      <description>RT @SpaceX: Liftoff!</description>
+      <guid isPermaLink="false">https://x.com/elonmusk/status/2127292928003633354</guid>
+      <pubDate>Mon, 30 Nov 2026 06:45:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>[elonmusk]RT @Scobleizer: My Optimus dream. A single drone shot. Over a seemingly real neighborhood. Looks like mine and yours, but might be on the…</title>
+      <link>https://x.com/elonmusk/status/2127293442019467305</link>
+      <description>RT @Scobleizer: My Optimus dream. A single drone shot. Over a seemingly real neighborhood. Looks like mine and yours, but might be on the…</description>
+      <guid isPermaLink="false">https://x.com/elonmusk/status/2127293442019467305</guid>
+      <pubDate>Mon, 30 Nov 2026 06:47:34 +0000</pubDate>
     </item>
   </channel>
 </rss>
