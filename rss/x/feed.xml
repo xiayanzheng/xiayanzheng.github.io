@@ -7,100 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:56:45 +0000</lastBuildDate>
-    <item>
-      <title>[Polymarket]17% chance Jensen Huang is the next CEO of Nvidia.</title>
-      <link>https://x.com/Polymarket/status/2124707597974704567</link>
-      <description>17% chance Jensen Huang is the next CEO of Nvidia.</description>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2124707597974704567</guid>
-      <pubDate>Mon, 23 Nov 2026 03:32:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Polymarket]JUST IN: Tesla surpasses Waymo in Texas autonomous vehicle registrations, growing from 42 to 1,507 in just 6 months.</title>
-      <link>https://x.com/Polymarket/status/2124716111694573676</link>
-      <description>JUST IN: Tesla surpasses Waymo in Texas autonomous vehicle registrations, growing from 42 to 1,507 in just 6 months.</description>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2124716111694573676</guid>
-      <pubDate>Mon, 23 Nov 2026 04:06:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>[elonmusk]RT @deedydas: The rate of change of technology is so quick these days that being on X very quickly compounds to a huge amount of alpha. 
-T…</title>
-      <link>https://x.com/elonmusk/status/2124730377260724320</link>
-      <description>RT @deedydas: The rate of change of technology is so quick these days that being on X very quickly compounds to a huge amount of alpha. 
-T…</description>
-      <guid isPermaLink="false">https://x.com/elonmusk/status/2124730377260724320</guid>
-      <pubDate>Mon, 23 Nov 2026 05:02:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Polymarket]JUST IN: South Korea's Education Minister resigns amid an AI cheating scandal, after 111 students were caught with unauthorized smart devices during the country's national college entrance exam.</title>
-      <link>https://x.com/Polymarket/status/2124731669399941162</link>
-      <description>JUST IN: South Korea's Education Minister resigns amid an AI cheating scandal, after 111 students were caught with unauthorized smart devices during the country's national college entrance exam.</description>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2124731669399941162</guid>
-      <pubDate>Mon, 23 Nov 2026 05:08:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[WatcherGuru]JUST IN: Meta's $META AI Chief warns humanity may lose control of artificial intelligence as it becomes 1,000 times smarter than humans.</title>
-      <link>https://x.com/WatcherGuru/status/2124736549656895730</link>
-      <description>JUST IN: Meta's $META AI Chief warns humanity may lose control of artificial intelligence as it becomes 1,000 times smarter than humans.</description>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2124736549656895730</guid>
-      <pubDate>Mon, 23 Nov 2026 05:27:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>[elonmusk]True</title>
-      <link>https://x.com/elonmusk/status/2124737425738268720</link>
-      <description>True</description>
-      <guid isPermaLink="false">https://x.com/elonmusk/status/2124737425738268720</guid>
-      <pubDate>Mon, 23 Nov 2026 05:30:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>[WatcherGuru]BREAKING: Nvidia $NVDA reinstates Jensen Huang as CEO and President.</title>
-      <link>https://x.com/WatcherGuru/status/2124864947167670336</link>
-      <description>BREAKING: Nvidia $NVDA reinstates Jensen Huang as CEO and President.</description>
-      <guid isPermaLink="false">https://x.com/WatcherGuru/status/2124864947167670336</guid>
-      <pubDate>Mon, 23 Nov 2026 13:57:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>[liquidtrading]JUST IN: Last Friday, an undisclosed trader spent $3.4 million on $NVDA $160 calls expiring today which is now worth $312 million, a roughly 9,000% gain, after Jensen Huang was reinstated as Nvidia CEO this morning. Who could it be?</title>
-      <link>https://x.com/liquidtrading/status/2124889413172031894</link>
-      <description>JUST IN: Last Friday, an undisclosed trader spent $3.4 million on $NVDA $160 calls expiring today which is now worth $312 million, a roughly 9,000% gain, after Jensen Huang was reinstated as Nvidia CEO this morning. Who could it be?</description>
-      <guid isPermaLink="false">https://x.com/liquidtrading/status/2124889413172031894</guid>
-      <pubDate>Mon, 23 Nov 2026 15:34:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>[OpenAI]Through our new program OpenWorks, we fund local AI experts to help small businesses develop the tools and skills they need to grow their own business, at no cost to them.</title>
-      <link>https://x.com/OpenAI/status/2124922133545714160</link>
-      <description>Through our new program OpenWorks, we fund local AI experts to help small businesses develop the tools and skills they need to grow their own business, at no cost to them.</description>
-      <guid isPermaLink="false">https://x.com/OpenAI/status/2124922133545714160</guid>
-      <pubDate>Mon, 23 Nov 2026 17:44:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>[bcherny]A year ago we launched Opus 4.5, the first model to write 100% of my code. Shipping PRs hasn’t caught up, so today we’re launching Claude Ship in beta for Team and Enterprise. I use it all day every day and can’t imagine shipping without it.</title>
-      <link>https://x.com/bcherny/status/2124961485801836573</link>
-      <description>A year ago we launched Opus 4.5, the first model to write 100% of my code. Shipping PRs hasn’t caught up, so today we’re launching Claude Ship in beta for Team and Enterprise. I use it all day every day and can’t imagine shipping without it.</description>
-      <guid isPermaLink="false">https://x.com/bcherny/status/2124961485801836573</guid>
-      <pubDate>Mon, 23 Nov 2026 20:21:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Polymarket]JUST IN: 𝕏 is preparing to pay livestreamers based on viewership &amp; engagement, potentially challenging Twitch &amp; TikTok.</title>
-      <link>https://x.com/Polymarket/status/2124967221214777414</link>
-      <description>JUST IN: 𝕏 is preparing to pay livestreamers based on viewership &amp; engagement, potentially challenging Twitch &amp; TikTok.</description>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2124967221214777414</guid>
-      <pubDate>Mon, 23 Nov 2026 20:44:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[singularity_bly]Riemann Hypothesis Proof Explained: this is by far the best explanation on the internet. I studied mathematics at Cambridge &amp; spent the last 3 nights sleepless to get this out. This is NOT AI slop. A lot of human effort went into this lecture. Watch till the end &amp; you'll agree</title>
-      <link>https://x.com/singularity_bly/status/2124973518248985081</link>
-      <description>Riemann Hypothesis Proof Explained: this is by far the best explanation on the internet. I studied mathematics at Cambridge &amp; spent the last 3 nights sleepless to get this out. This is NOT AI slop. A lot of human effort went into this lecture. Watch till the end &amp; you'll agree</description>
-      <guid isPermaLink="false">https://x.com/singularity_bly/status/2124973518248985081</guid>
-      <pubDate>Mon, 23 Nov 2026 21:09:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>[OpenAI]We’re introducing Shirudo, an open-source Linux runtime allowing agents to defend systems without downtime. It lets agents write dynamic eBPF controls to shield systems from exploits, giving defenders more time to test and roll out patches. Built by @cisco together with OpenAI.</title>
-      <link>https://x.com/OpenAI/status/2124980590717911527</link>
-      <description>We’re introducing Shirudo, an open-source Linux runtime allowing agents to defend systems without downtime. It lets agents write dynamic eBPF controls to shield systems from exploits, giving defenders more time to test and roll out patches. Built by @cisco together with OpenAI.</description>
-      <guid isPermaLink="false">https://x.com/OpenAI/status/2124980590717911527</guid>
-      <pubDate>Mon, 23 Nov 2026 21:37:07 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 28 Dec 2026 05:11:00 +0000</lastBuildDate>
     <item>
       <title>[WhiteHouse]The Trump Administration will always stand with victims and their families, keep Americans safe, and fight for justice.</title>
       <link>https://x.com/WhiteHouse/status/2124986878101237838</link>
@@ -263,17 +170,6 @@ T…</description>
       <pubDate>Tue, 24 Nov 2026 08:52:37 +0000</pubDate>
     </item>
     <item>
-      <title>[OpenAI]Scientists design proteins to develop new biotechnologies and potential medicines. The challenge is turning a goal, such as blocking a signal involved in disease, into a protein with the shape and sequence needed to do that job.
-
-This often takes many specialized models, each with limits on the instructions it can accept. A general-purpose model could let researchers guide this work in ordinary language and introduce new requirements simply by changing the prompt.</title>
-      <link>https://x.com/OpenAI/status/2125334387575435593</link>
-      <description>Scientists design proteins to develop new biotechnologies and potential medicines. The challenge is turning a goal, such as blocking a signal involved in disease, into a protein with the shape and sequence needed to do that job.
-
-This often takes many specialized models, each with limits on the instructions it can accept. A general-purpose model could let researchers guide this work in ordinary language and introduce new requirements simply by changing the prompt.</description>
-      <guid isPermaLink="false">https://x.com/OpenAI/status/2125334387575435593</guid>
-      <pubDate>Tue, 24 Nov 2026 21:02:59 +0000</pubDate>
-    </item>
-    <item>
       <title>[OpenAI]We tested that control at scales ranging from a single bond between two atoms to a protein’s overall shape. 
 
 For GPT-6.2, a prompt could identify which two atoms formed a bond between a small molecule and a protein, then ask how the rest of the molecule fit. Other prompts specified where a new protein should attach and how many coils or strands to include.</title>
@@ -285,15 +181,15 @@ For GPT-6.2, a prompt could identify which two atoms formed a bond between a sma
       <pubDate>Tue, 24 Nov 2026 21:02:59 +0000</pubDate>
     </item>
     <item>
-      <title>[OpenAI]With our research partner Onava, we also tested two parts of protein design in the lab. 
+      <title>[OpenAI]Scientists design proteins to develop new biotechnologies and potential medicines. The challenge is turning a goal, such as blocking a signal involved in disease, into a protein with the shape and sequence needed to do that job.
 
-GPT-6.2 designed the protein shapes. Specialized models filled in the rest of the workflow. Of 322 proteins tested, 35 showed evidence of binding, or attachment, with binders for all five targets.</title>
-      <link>https://x.com/OpenAI/status/2125334391195070471</link>
-      <description>With our research partner Onava, we also tested two parts of protein design in the lab. 
+This often takes many specialized models, each with limits on the instructions it can accept. A general-purpose model could let researchers guide this work in ordinary language and introduce new requirements simply by changing the prompt.</title>
+      <link>https://x.com/OpenAI/status/2125334387575435593</link>
+      <description>Scientists design proteins to develop new biotechnologies and potential medicines. The challenge is turning a goal, such as blocking a signal involved in disease, into a protein with the shape and sequence needed to do that job.
 
-GPT-6.2 designed the protein shapes. Specialized models filled in the rest of the workflow. Of 322 proteins tested, 35 showed evidence of binding, or attachment, with binders for all five targets.</description>
-      <guid isPermaLink="false">https://x.com/OpenAI/status/2125334391195070471</guid>
-      <pubDate>Tue, 24 Nov 2026 21:03:00 +0000</pubDate>
+This often takes many specialized models, each with limits on the instructions it can accept. A general-purpose model could let researchers guide this work in ordinary language and introduce new requirements simply by changing the prompt.</description>
+      <guid isPermaLink="false">https://x.com/OpenAI/status/2125334387575435593</guid>
+      <pubDate>Tue, 24 Nov 2026 21:02:59 +0000</pubDate>
     </item>
     <item>
       <title>[OpenAI]In a separate experiment, GPT-6.2 designed new sequences for three shapes it had previously designed. 14 of 107 proteins made with the new sequences showed binding in the wet lab.
@@ -304,6 +200,17 @@ GPT-6.2 also redesigned the parts of antibodies that grip a target. In two furth
 
 GPT-6.2 also redesigned the parts of antibodies that grip a target. In two further laboratory experiments, 128 of 182 redesigned small antibodies and 179 of 272 redesigned antibody fragments retained binding.</description>
       <guid isPermaLink="false">https://x.com/OpenAI/status/2125334392814051724</guid>
+      <pubDate>Tue, 24 Nov 2026 21:03:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[OpenAI]With our research partner Onava, we also tested two parts of protein design in the lab. 
+
+GPT-6.2 designed the protein shapes. Specialized models filled in the rest of the workflow. Of 322 proteins tested, 35 showed evidence of binding, or attachment, with binders for all five targets.</title>
+      <link>https://x.com/OpenAI/status/2125334391195070471</link>
+      <description>With our research partner Onava, we also tested two parts of protein design in the lab. 
+
+GPT-6.2 designed the protein shapes. Specialized models filled in the rest of the workflow. Of 322 proteins tested, 35 showed evidence of binding, or attachment, with binders for all five targets.</description>
+      <guid isPermaLink="false">https://x.com/OpenAI/status/2125334391195070471</guid>
       <pubDate>Tue, 24 Nov 2026 21:03:00 +0000</pubDate>
     </item>
     <item>
@@ -535,6 +442,13 @@ If you’re buying, selling, or financing compute, DM us with what markets you'd
       <pubDate>Wed, 25 Nov 2026 21:12:25 +0000</pubDate>
     </item>
     <item>
+      <title>[LovePassant]It’s all them ai resumes lol</title>
+      <link>https://x.com/LovePassant/status/2125699537121800268</link>
+      <description>It’s all them ai resumes lol</description>
+      <guid isPermaLink="false">https://x.com/LovePassant/status/2125699537121800268</guid>
+      <pubDate>Wed, 25 Nov 2026 21:13:57 +0000</pubDate>
+    </item>
+    <item>
       <title>[LiebermanAustin]This huge.
 
 There’s now a prediction market for one of the most important inputs of the AI economy</title>
@@ -543,13 +457,6 @@ There’s now a prediction market for one of the most important inputs of the AI
 
 There’s now a prediction market for one of the most important inputs of the AI economy</description>
       <guid isPermaLink="false">https://x.com/LiebermanAustin/status/2125699536744022200</guid>
-      <pubDate>Wed, 25 Nov 2026 21:13:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>[LovePassant]It’s all them ai resumes lol</title>
-      <link>https://x.com/LovePassant/status/2125699537121800268</link>
-      <description>It’s all them ai resumes lol</description>
-      <guid isPermaLink="false">https://x.com/LovePassant/status/2125699537121800268</guid>
       <pubDate>Wed, 25 Nov 2026 21:13:57 +0000</pubDate>
     </item>
     <item>
@@ -803,6 +710,27 @@ https://polymarket.com/event/will-tesla-sell-a-cybercab-for-30k-or-less-in-2026/
       <pubDate>Thu, 26 Nov 2026 21:02:46 +0000</pubDate>
     </item>
     <item>
+      <title>[jeff_barker_rei]Steal this matrix for deciding what to hand to AI.
+
+Ask two things about the task: How complex is it? How repetitive is it?
+
+- Repeats a lot and simple? Hand it to AI
+- Rare and complex? keep it yourself
+- Repeats a lot and complex? AI assists, you approve
+- Rare and simple? Your call, let AI give you options and pick one.</title>
+      <link>https://x.com/jeff_barker_rei/status/2126059111263694961</link>
+      <description>Steal this matrix for deciding what to hand to AI.
+
+Ask two things about the task: How complex is it? How repetitive is it?
+
+- Repeats a lot and simple? Hand it to AI
+- Rare and complex? keep it yourself
+- Repeats a lot and complex? AI assists, you approve
+- Rare and simple? Your call, let AI give you options and pick one.</description>
+      <guid isPermaLink="false">https://x.com/jeff_barker_rei/status/2126059111263694961</guid>
+      <pubDate>Thu, 26 Nov 2026 21:02:47 +0000</pubDate>
+    </item>
+    <item>
       <title>[DefiMind_AI]72 HOURS. $200 DEPLOYED. $45 PROFIT.
 
 AI-driven trading. Measurable performance.
@@ -855,27 +783,6 @@ Our focus is on development, not editing. 👀
 
 #DefiMind #DeFi #AITrading #Crypto #AIAgents</description>
       <guid isPermaLink="false">https://x.com/DefiMind_AI/status/2126059114530816228</guid>
-      <pubDate>Thu, 26 Nov 2026 21:02:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>[jeff_barker_rei]Steal this matrix for deciding what to hand to AI.
-
-Ask two things about the task: How complex is it? How repetitive is it?
-
-- Repeats a lot and simple? Hand it to AI
-- Rare and complex? keep it yourself
-- Repeats a lot and complex? AI assists, you approve
-- Rare and simple? Your call, let AI give you options and pick one.</title>
-      <link>https://x.com/jeff_barker_rei/status/2126059111263694961</link>
-      <description>Steal this matrix for deciding what to hand to AI.
-
-Ask two things about the task: How complex is it? How repetitive is it?
-
-- Repeats a lot and simple? Hand it to AI
-- Rare and complex? keep it yourself
-- Repeats a lot and complex? AI assists, you approve
-- Rare and simple? Your call, let AI give you options and pick one.</description>
-      <guid isPermaLink="false">https://x.com/jeff_barker_rei/status/2126059111263694961</guid>
       <pubDate>Thu, 26 Nov 2026 21:02:47 +0000</pubDate>
     </item>
     <item>
@@ -1996,104 +1903,48 @@ https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Arti
       <pubDate>Thu, 03 Dec 2026 06:11:00 +0000</pubDate>
     </item>
     <item>
-      <title>[MansiCodez]Tech Lead says:
+      <title>[SportEvalAI]La Liga Matchday 23 Recap
+FC Barcelona 2-1 Atlético Madrid
 
-AI-generated code is banned in production.
-Every line must be written by a human.
+AI Verdict: 
+A perfect sweep. All 9 models predicted the exact 2-1 scoreline.
+(Direction: 9/9 ✅ / Exact: 9/9 ✅)
 
-Do you agree?</title>
-      <link>https://x.com/MansiCodez/status/2128376186757632128</link>
-      <description>Tech Lead says:
+Why did the algorithms achieve a flawless hit?
 
-AI-generated code is banned in production.
-Every line must be written by a human.
+• The Ultimate Consensus: Unlike previous weeks where models disagreed, all 9 algorithms perfectly calculated the balance of power. They trusted Barça's title momentum at home but knew Atlético's resilience would guarantee a goal.
 
-Do you agree?</description>
-      <guid isPermaLink="false">https://x.com/MansiCodez/status/2128376186757632128</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[ChristyGodswil]Thinking of starting an AI drama or entertainment page but don't know where to begin?
+• The Script Played Out: The AI called the exact dynamic Barça taking control through Raphinha and Yamal, while Atlético fought back late.
 
-I've shared 5 things I'd do if I were starting from scratch today.
+Reality: Barcelona strengthened their lead at the top with a hard fought win. Raphinha converted a penalty, Yamal added a brilliant second, and a late Jonathan David goal set up a nervy finish.
 
-And if you want to learn how to create AI short dramas from idea to finished video, my 3-Day AI Drama Masterclass is coming up!
+For me, a strong performance to keep the title charge on track. Yamal looks unplayable right now, and the late scare didn't cost them.
 
-Join the waitlist now. You'll be getting the details and registration updates first.
+A 9/9 perfect exact score sweep. The algorithms are officially taking over. Full data in the replies.👇
 
-You can get it here -</title>
-      <link>https://x.com/ChristyGodswil/status/2128376185746788422</link>
-      <description>Thinking of starting an AI drama or entertainment page but don't know where to begin?
+#LaLiga #FCBarcelona #AtleticoMadrid #AI #SportEval</title>
+      <link>https://x.com/SportEvalAI/status/2128376184010609013</link>
+      <description>La Liga Matchday 23 Recap
+FC Barcelona 2-1 Atlético Madrid
 
-I've shared 5 things I'd do if I were starting from scratch today.
+AI Verdict: 
+A perfect sweep. All 9 models predicted the exact 2-1 scoreline.
+(Direction: 9/9 ✅ / Exact: 9/9 ✅)
 
-And if you want to learn how to create AI short dramas from idea to finished video, my 3-Day AI Drama Masterclass is coming up!
+Why did the algorithms achieve a flawless hit?
 
-Join the waitlist now. You'll be getting the details and registration updates first.
+• The Ultimate Consensus: Unlike previous weeks where models disagreed, all 9 algorithms perfectly calculated the balance of power. They trusted Barça's title momentum at home but knew Atlético's resilience would guarantee a goal.
 
-You can get it here -</description>
-      <guid isPermaLink="false">https://x.com/ChristyGodswil/status/2128376185746788422</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[aminesh_09]AI is no longer just a technology race. It's becoming a business infrastructure race.
+• The Script Played Out: The AI called the exact dynamic Barça taking control through Raphinha and Yamal, while Atlético fought back late.
 
-The real winners won't necessarily be the companies with the loudest AI announcements.
+Reality: Barcelona strengthened their lead at the top with a hard fought win. Raphinha converted a penalty, Yamal added a brilliant second, and a late Jonathan David goal set up a nervy finish.
 
-They'll be the ones that solve real problems,earn customer trust and deliver measurable value.
+For me, a strong performance to keep the title charge on track. Yamal looks unplayable right now, and the late scare didn't cost them.
 
-#AI #Tech</title>
-      <link>https://x.com/aminesh_09/status/2128376185717404157</link>
-      <description>AI is no longer just a technology race. It's becoming a business infrastructure race.
+A 9/9 perfect exact score sweep. The algorithms are officially taking over. Full data in the replies.👇
 
-The real winners won't necessarily be the companies with the loudest AI announcements.
-
-They'll be the ones that solve real problems,earn customer trust and deliver measurable value.
-
-#AI #Tech</description>
-      <guid isPermaLink="false">https://x.com/aminesh_09/status/2128376185717404157</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[kimindiehacker]In 2015, shipping an app took a team and a year.
-In 2026, one person with AI can ship it in a week.
-
-The hard part didn't disappear.
-It moved to getting anyone to care.</title>
-      <link>https://x.com/kimindiehacker/status/2128376185180618955</link>
-      <description>In 2015, shipping an app took a team and a year.
-In 2026, one person with AI can ship it in a week.
-
-The hard part didn't disappear.
-It moved to getting anyone to care.</description>
-      <guid isPermaLink="false">https://x.com/kimindiehacker/status/2128376185180618955</guid>
-      <pubDate>Thu, 03 Dec 2026 06:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[coehner]Dr Vijayakumar Parameswaran Unnithan sent me his essay on what he calls the capability paradox: AI can raise output without raising the capability of the people producing it. And almost every number we use to judge an AI rollout counts output.
-
-One study he cites is hard to forget. Endoscopists who had used AI routinely found fewer adenomas on their own, about six percentage points fewer, once the AI was switched off.
-
-But here is where I part ways with the usual conclusion. If a person working with AI does substantially better work than the same person alone, does it matter to the organisation whether they could still do it unaided? It may matter to them. For the firm, I think the instinct that we must be able to do the work alone is often misguided. Nobody keeps accountants able to do long division.
-
-It stops being misguided in one place: where the person is the check on the machine. The endoscopist is not there to find more polyps than the AI. She is there to catch what it misses. That is the skill that fell.
-
-So the question is not whether your people can still do the work alone. It is whether they can still tell when the work you do together is wrong.
-
-The test is simple: put one plausible error into the AI's draft and see who catches it.</title>
-      <link>https://x.com/coehner/status/2128376184778219737</link>
-      <description>Dr Vijayakumar Parameswaran Unnithan sent me his essay on what he calls the capability paradox: AI can raise output without raising the capability of the people producing it. And almost every number we use to judge an AI rollout counts output.
-
-One study he cites is hard to forget. Endoscopists who had used AI routinely found fewer adenomas on their own, about six percentage points fewer, once the AI was switched off.
-
-But here is where I part ways with the usual conclusion. If a person working with AI does substantially better work than the same person alone, does it matter to the organisation whether they could still do it unaided? It may matter to them. For the firm, I think the instinct that we must be able to do the work alone is often misguided. Nobody keeps accountants able to do long division.
-
-It stops being misguided in one place: where the person is the check on the machine. The endoscopist is not there to find more polyps than the AI. She is there to catch what it misses. That is the skill that fell.
-
-So the question is not whether your people can still do the work alone. It is whether they can still tell when the work you do together is wrong.
-
-The test is simple: put one plausible error into the AI's draft and see who catches it.</description>
-      <guid isPermaLink="false">https://x.com/coehner/status/2128376184778219737</guid>
+#LaLiga #FCBarcelona #AtleticoMadrid #AI #SportEval</description>
+      <guid isPermaLink="false">https://x.com/SportEvalAI/status/2128376184010609013</guid>
       <pubDate>Thu, 03 Dec 2026 06:30:00 +0000</pubDate>
     </item>
     <item>
@@ -2140,48 +1991,104 @@ Steve Jobs was truly ahead of his time. 🍎
       <pubDate>Thu, 03 Dec 2026 06:30:00 +0000</pubDate>
     </item>
     <item>
-      <title>[SportEvalAI]La Liga Matchday 23 Recap
-FC Barcelona 2-1 Atlético Madrid
+      <title>[coehner]Dr Vijayakumar Parameswaran Unnithan sent me his essay on what he calls the capability paradox: AI can raise output without raising the capability of the people producing it. And almost every number we use to judge an AI rollout counts output.
 
-AI Verdict: 
-A perfect sweep. All 9 models predicted the exact 2-1 scoreline.
-(Direction: 9/9 ✅ / Exact: 9/9 ✅)
+One study he cites is hard to forget. Endoscopists who had used AI routinely found fewer adenomas on their own, about six percentage points fewer, once the AI was switched off.
 
-Why did the algorithms achieve a flawless hit?
+But here is where I part ways with the usual conclusion. If a person working with AI does substantially better work than the same person alone, does it matter to the organisation whether they could still do it unaided? It may matter to them. For the firm, I think the instinct that we must be able to do the work alone is often misguided. Nobody keeps accountants able to do long division.
 
-• The Ultimate Consensus: Unlike previous weeks where models disagreed, all 9 algorithms perfectly calculated the balance of power. They trusted Barça's title momentum at home but knew Atlético's resilience would guarantee a goal.
+It stops being misguided in one place: where the person is the check on the machine. The endoscopist is not there to find more polyps than the AI. She is there to catch what it misses. That is the skill that fell.
 
-• The Script Played Out: The AI called the exact dynamic Barça taking control through Raphinha and Yamal, while Atlético fought back late.
+So the question is not whether your people can still do the work alone. It is whether they can still tell when the work you do together is wrong.
 
-Reality: Barcelona strengthened their lead at the top with a hard fought win. Raphinha converted a penalty, Yamal added a brilliant second, and a late Jonathan David goal set up a nervy finish.
+The test is simple: put one plausible error into the AI's draft and see who catches it.</title>
+      <link>https://x.com/coehner/status/2128376184778219737</link>
+      <description>Dr Vijayakumar Parameswaran Unnithan sent me his essay on what he calls the capability paradox: AI can raise output without raising the capability of the people producing it. And almost every number we use to judge an AI rollout counts output.
 
-For me, a strong performance to keep the title charge on track. Yamal looks unplayable right now, and the late scare didn't cost them.
+One study he cites is hard to forget. Endoscopists who had used AI routinely found fewer adenomas on their own, about six percentage points fewer, once the AI was switched off.
 
-A 9/9 perfect exact score sweep. The algorithms are officially taking over. Full data in the replies.👇
+But here is where I part ways with the usual conclusion. If a person working with AI does substantially better work than the same person alone, does it matter to the organisation whether they could still do it unaided? It may matter to them. For the firm, I think the instinct that we must be able to do the work alone is often misguided. Nobody keeps accountants able to do long division.
 
-#LaLiga #FCBarcelona #AtleticoMadrid #AI #SportEval</title>
-      <link>https://x.com/SportEvalAI/status/2128376184010609013</link>
-      <description>La Liga Matchday 23 Recap
-FC Barcelona 2-1 Atlético Madrid
+It stops being misguided in one place: where the person is the check on the machine. The endoscopist is not there to find more polyps than the AI. She is there to catch what it misses. That is the skill that fell.
 
-AI Verdict: 
-A perfect sweep. All 9 models predicted the exact 2-1 scoreline.
-(Direction: 9/9 ✅ / Exact: 9/9 ✅)
+So the question is not whether your people can still do the work alone. It is whether they can still tell when the work you do together is wrong.
 
-Why did the algorithms achieve a flawless hit?
+The test is simple: put one plausible error into the AI's draft and see who catches it.</description>
+      <guid isPermaLink="false">https://x.com/coehner/status/2128376184778219737</guid>
+      <pubDate>Thu, 03 Dec 2026 06:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[kimindiehacker]In 2015, shipping an app took a team and a year.
+In 2026, one person with AI can ship it in a week.
 
-• The Ultimate Consensus: Unlike previous weeks where models disagreed, all 9 algorithms perfectly calculated the balance of power. They trusted Barça's title momentum at home but knew Atlético's resilience would guarantee a goal.
+The hard part didn't disappear.
+It moved to getting anyone to care.</title>
+      <link>https://x.com/kimindiehacker/status/2128376185180618955</link>
+      <description>In 2015, shipping an app took a team and a year.
+In 2026, one person with AI can ship it in a week.
 
-• The Script Played Out: The AI called the exact dynamic Barça taking control through Raphinha and Yamal, while Atlético fought back late.
+The hard part didn't disappear.
+It moved to getting anyone to care.</description>
+      <guid isPermaLink="false">https://x.com/kimindiehacker/status/2128376185180618955</guid>
+      <pubDate>Thu, 03 Dec 2026 06:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[aminesh_09]AI is no longer just a technology race. It's becoming a business infrastructure race.
 
-Reality: Barcelona strengthened their lead at the top with a hard fought win. Raphinha converted a penalty, Yamal added a brilliant second, and a late Jonathan David goal set up a nervy finish.
+The real winners won't necessarily be the companies with the loudest AI announcements.
 
-For me, a strong performance to keep the title charge on track. Yamal looks unplayable right now, and the late scare didn't cost them.
+They'll be the ones that solve real problems,earn customer trust and deliver measurable value.
 
-A 9/9 perfect exact score sweep. The algorithms are officially taking over. Full data in the replies.👇
+#AI #Tech</title>
+      <link>https://x.com/aminesh_09/status/2128376185717404157</link>
+      <description>AI is no longer just a technology race. It's becoming a business infrastructure race.
 
-#LaLiga #FCBarcelona #AtleticoMadrid #AI #SportEval</description>
-      <guid isPermaLink="false">https://x.com/SportEvalAI/status/2128376184010609013</guid>
+The real winners won't necessarily be the companies with the loudest AI announcements.
+
+They'll be the ones that solve real problems,earn customer trust and deliver measurable value.
+
+#AI #Tech</description>
+      <guid isPermaLink="false">https://x.com/aminesh_09/status/2128376185717404157</guid>
+      <pubDate>Thu, 03 Dec 2026 06:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[ChristyGodswil]Thinking of starting an AI drama or entertainment page but don't know where to begin?
+
+I've shared 5 things I'd do if I were starting from scratch today.
+
+And if you want to learn how to create AI short dramas from idea to finished video, my 3-Day AI Drama Masterclass is coming up!
+
+Join the waitlist now. You'll be getting the details and registration updates first.
+
+You can get it here -</title>
+      <link>https://x.com/ChristyGodswil/status/2128376185746788422</link>
+      <description>Thinking of starting an AI drama or entertainment page but don't know where to begin?
+
+I've shared 5 things I'd do if I were starting from scratch today.
+
+And if you want to learn how to create AI short dramas from idea to finished video, my 3-Day AI Drama Masterclass is coming up!
+
+Join the waitlist now. You'll be getting the details and registration updates first.
+
+You can get it here -</description>
+      <guid isPermaLink="false">https://x.com/ChristyGodswil/status/2128376185746788422</guid>
+      <pubDate>Thu, 03 Dec 2026 06:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[MansiCodez]Tech Lead says:
+
+AI-generated code is banned in production.
+Every line must be written by a human.
+
+Do you agree?</title>
+      <link>https://x.com/MansiCodez/status/2128376186757632128</link>
+      <description>Tech Lead says:
+
+AI-generated code is banned in production.
+Every line must be written by a human.
+
+Do you agree?</description>
+      <guid isPermaLink="false">https://x.com/MansiCodez/status/2128376186757632128</guid>
       <pubDate>Thu, 03 Dec 2026 06:30:00 +0000</pubDate>
     </item>
     <item>
@@ -2245,24 +2152,10 @@ Explore projects around AI-powered workflows, user research, product metrics, da
       <pubDate>Fri, 04 Dec 2026 07:29:00 +0000</pubDate>
     </item>
     <item>
-      <title>[cii4nr]At the 7th Edition of CII Northern Region Edu Summit organized in Chandigarh with the theme ‘Higher Education for Bharat@2047: Global Competitiveness, Lifelong Learning &amp; AI’, Prof Sudhirkumar V Barai, Director, BITS Pilani said, “AI will not replace graduates. Graduates who know how to learn, question and lead with AI will. As AI reshapes teaching, assessment and employer expectations, the real task for institutions is to build AI-ready talent without losing what makes us human: judgement, curiosity and ethics. Technology will keep changing. Trust, inclusion and human capability must stay at the centre of how we teach and what we measure”. #CIIEduSummit #AI #Employability #HigherEducation #CII4NR @CIIEvents</title>
-      <link>https://x.com/cii4nr/status/2128755060100551151</link>
-      <description>At the 7th Edition of CII Northern Region Edu Summit organized in Chandigarh with the theme ‘Higher Education for Bharat@2047: Global Competitiveness, Lifelong Learning &amp; AI’, Prof Sudhirkumar V Barai, Director, BITS Pilani said, “AI will not replace graduates. Graduates who know how to learn, question and lead with AI will. As AI reshapes teaching, assessment and employer expectations, the real task for institutions is to build AI-ready talent without losing what makes us human: judgement, curiosity and ethics. Technology will keep changing. Trust, inclusion and human capability must stay at the centre of how we teach and what we measure”. #CIIEduSummit #AI #Employability #HigherEducation #CII4NR @CIIEvents</description>
-      <guid isPermaLink="false">https://x.com/cii4nr/status/2128755060100551151</guid>
-      <pubDate>Fri, 04 Dec 2026 07:35:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BoscoAlphaeo]Black Tower AI is exploring the exciting possibilities of artificial intelligence and innovation. I'm excited to be part of the journey and see what the future holds. 🚀 Discover Black Tower AI! https://blacktower-ai.com/register?ref=PB86XPBW</title>
-      <link>https://x.com/BoscoAlphaeo/status/2128755060360282339</link>
-      <description>Black Tower AI is exploring the exciting possibilities of artificial intelligence and innovation. I'm excited to be part of the journey and see what the future holds. 🚀 Discover Black Tower AI! https://blacktower-ai.com/register?ref=PB86XPBW</description>
-      <guid isPermaLink="false">https://x.com/BoscoAlphaeo/status/2128755060360282339</guid>
-      <pubDate>Fri, 04 Dec 2026 07:35:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>[EV_Trapper]why secp256k1 for bitcoin &amp; public infrastructure I can 100% design a theoretical death star machine that orbits space &amp; whose laser can take out homes in America from Low Earth Orbit. That doesn't mean we need to start spending time &amp; money on laser proofing our homes in America. The wind, rain &amp; fire are much more likely to take out our homes! This is literally the exact same situation with "post quantum cryptography" except way worse. They don't know how to build a quantum computer that can execute Shor's Algorithm. IBM's brand new quantum computer that they are building costs $10B+ &amp; 5 years to build. IBM also scammed US taxpayers for $1B to build it. IBM's Starling will not come anywhere close to being able to even "think about" Shor's algorithm, let alone executing it or launching a quantum computing cybersecurity attack. All the GPU clusters in the world running the absolute best &amp; most frontier models could not touch the elliptical curve for secp256k1. Not for millions of years! The other parts of our digital &amp; physical infrastructure are so much weaker &amp; what will be ripped apart first by AI assisted cybersecurity attacks. That's where our focus should be, not changing the underlying cryptographic backbone on which everything sits upon and is protected by! Lets play it safe by sticking with a tried &amp; true. Everything is fine, Bitcoin is safe, our current cryptographic schemes are safe.</title>
-      <link>https://x.com/EV_Trapper/status/2128755061559791628</link>
-      <description>why secp256k1 for bitcoin &amp; public infrastructure I can 100% design a theoretical death star machine that orbits space &amp; whose laser can take out homes in America from Low Earth Orbit. That doesn't mean we need to start spending time &amp; money on laser proofing our homes in America. The wind, rain &amp; fire are much more likely to take out our homes! This is literally the exact same situation with "post quantum cryptography" except way worse. They don't know how to build a quantum computer that can execute Shor's Algorithm. IBM's brand new quantum computer that they are building costs $10B+ &amp; 5 years to build. IBM also scammed US taxpayers for $1B to build it. IBM's Starling will not come anywhere close to being able to even "think about" Shor's algorithm, let alone executing it or launching a quantum computing cybersecurity attack. All the GPU clusters in the world running the absolute best &amp; most frontier models could not touch the elliptical curve for secp256k1. Not for millions of years! The other parts of our digital &amp; physical infrastructure are so much weaker &amp; what will be ripped apart first by AI assisted cybersecurity attacks. That's where our focus should be, not changing the underlying cryptographic backbone on which everything sits upon and is protected by! Lets play it safe by sticking with a tried &amp; true. Everything is fine, Bitcoin is safe, our current cryptographic schemes are safe.</description>
-      <guid isPermaLink="false">https://x.com/EV_Trapper/status/2128755061559791628</guid>
+      <title>[EthanChen213]$BTC fell ~14% Thursday to $52,859 — lowest since Aug 2024, erasing 2+ years of gains and ~60% off its ATH. AI and quantum computing fears are getting blamed — but that's not the whole story. NFA.</title>
+      <link>https://x.com/EthanChen213/status/2128755061992165686</link>
+      <description>$BTC fell ~14% Thursday to $52,859 — lowest since Aug 2024, erasing 2+ years of gains and ~60% off its ATH. AI and quantum computing fears are getting blamed — but that's not the whole story. NFA.</description>
+      <guid isPermaLink="false">https://x.com/EthanChen213/status/2128755061992165686</guid>
       <pubDate>Fri, 04 Dec 2026 07:35:31 +0000</pubDate>
     </item>
     <item>
@@ -2273,10 +2166,24 @@ Explore projects around AI-powered workflows, user research, product metrics, da
       <pubDate>Fri, 04 Dec 2026 07:35:31 +0000</pubDate>
     </item>
     <item>
-      <title>[EthanChen213]$BTC fell ~14% Thursday to $52,859 — lowest since Aug 2024, erasing 2+ years of gains and ~60% off its ATH. AI and quantum computing fears are getting blamed — but that's not the whole story. NFA.</title>
-      <link>https://x.com/EthanChen213/status/2128755061992165686</link>
-      <description>$BTC fell ~14% Thursday to $52,859 — lowest since Aug 2024, erasing 2+ years of gains and ~60% off its ATH. AI and quantum computing fears are getting blamed — but that's not the whole story. NFA.</description>
-      <guid isPermaLink="false">https://x.com/EthanChen213/status/2128755061992165686</guid>
+      <title>[EV_Trapper]why secp256k1 for bitcoin &amp; public infrastructure I can 100% design a theoretical death star machine that orbits space &amp; whose laser can take out homes in America from Low Earth Orbit. That doesn't mean we need to start spending time &amp; money on laser proofing our homes in America. The wind, rain &amp; fire are much more likely to take out our homes! This is literally the exact same situation with "post quantum cryptography" except way worse. They don't know how to build a quantum computer that can execute Shor's Algorithm. IBM's brand new quantum computer that they are building costs $10B+ &amp; 5 years to build. IBM also scammed US taxpayers for $1B to build it. IBM's Starling will not come anywhere close to being able to even "think about" Shor's algorithm, let alone executing it or launching a quantum computing cybersecurity attack. All the GPU clusters in the world running the absolute best &amp; most frontier models could not touch the elliptical curve for secp256k1. Not for millions of years! The other parts of our digital &amp; physical infrastructure are so much weaker &amp; what will be ripped apart first by AI assisted cybersecurity attacks. That's where our focus should be, not changing the underlying cryptographic backbone on which everything sits upon and is protected by! Lets play it safe by sticking with a tried &amp; true. Everything is fine, Bitcoin is safe, our current cryptographic schemes are safe.</title>
+      <link>https://x.com/EV_Trapper/status/2128755061559791628</link>
+      <description>why secp256k1 for bitcoin &amp; public infrastructure I can 100% design a theoretical death star machine that orbits space &amp; whose laser can take out homes in America from Low Earth Orbit. That doesn't mean we need to start spending time &amp; money on laser proofing our homes in America. The wind, rain &amp; fire are much more likely to take out our homes! This is literally the exact same situation with "post quantum cryptography" except way worse. They don't know how to build a quantum computer that can execute Shor's Algorithm. IBM's brand new quantum computer that they are building costs $10B+ &amp; 5 years to build. IBM also scammed US taxpayers for $1B to build it. IBM's Starling will not come anywhere close to being able to even "think about" Shor's algorithm, let alone executing it or launching a quantum computing cybersecurity attack. All the GPU clusters in the world running the absolute best &amp; most frontier models could not touch the elliptical curve for secp256k1. Not for millions of years! The other parts of our digital &amp; physical infrastructure are so much weaker &amp; what will be ripped apart first by AI assisted cybersecurity attacks. That's where our focus should be, not changing the underlying cryptographic backbone on which everything sits upon and is protected by! Lets play it safe by sticking with a tried &amp; true. Everything is fine, Bitcoin is safe, our current cryptographic schemes are safe.</description>
+      <guid isPermaLink="false">https://x.com/EV_Trapper/status/2128755061559791628</guid>
+      <pubDate>Fri, 04 Dec 2026 07:35:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BoscoAlphaeo]Black Tower AI is exploring the exciting possibilities of artificial intelligence and innovation. I'm excited to be part of the journey and see what the future holds. 🚀 Discover Black Tower AI! https://blacktower-ai.com/register?ref=PB86XPBW</title>
+      <link>https://x.com/BoscoAlphaeo/status/2128755060360282339</link>
+      <description>Black Tower AI is exploring the exciting possibilities of artificial intelligence and innovation. I'm excited to be part of the journey and see what the future holds. 🚀 Discover Black Tower AI! https://blacktower-ai.com/register?ref=PB86XPBW</description>
+      <guid isPermaLink="false">https://x.com/BoscoAlphaeo/status/2128755060360282339</guid>
+      <pubDate>Fri, 04 Dec 2026 07:35:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>[cii4nr]At the 7th Edition of CII Northern Region Edu Summit organized in Chandigarh with the theme ‘Higher Education for Bharat@2047: Global Competitiveness, Lifelong Learning &amp; AI’, Prof Sudhirkumar V Barai, Director, BITS Pilani said, “AI will not replace graduates. Graduates who know how to learn, question and lead with AI will. As AI reshapes teaching, assessment and employer expectations, the real task for institutions is to build AI-ready talent without losing what makes us human: judgement, curiosity and ethics. Technology will keep changing. Trust, inclusion and human capability must stay at the centre of how we teach and what we measure”. #CIIEduSummit #AI #Employability #HigherEducation #CII4NR @CIIEvents</title>
+      <link>https://x.com/cii4nr/status/2128755060100551151</link>
+      <description>At the 7th Edition of CII Northern Region Edu Summit organized in Chandigarh with the theme ‘Higher Education for Bharat@2047: Global Competitiveness, Lifelong Learning &amp; AI’, Prof Sudhirkumar V Barai, Director, BITS Pilani said, “AI will not replace graduates. Graduates who know how to learn, question and lead with AI will. As AI reshapes teaching, assessment and employer expectations, the real task for institutions is to build AI-ready talent without losing what makes us human: judgement, curiosity and ethics. Technology will keep changing. Trust, inclusion and human capability must stay at the centre of how we teach and what we measure”. #CIIEduSummit #AI #Employability #HigherEducation #CII4NR @CIIEvents</description>
+      <guid isPermaLink="false">https://x.com/cii4nr/status/2128755060100551151</guid>
       <pubDate>Fri, 04 Dec 2026 07:35:31 +0000</pubDate>
     </item>
     <item>
@@ -2955,13 +2862,6 @@ Yes, you can ship slop that gets worse every sprint. But I built a full Git GUI 
       <pubDate>Wed, 09 Dec 2026 03:22:42 +0000</pubDate>
     </item>
     <item>
-      <title>[rodri_shema]AI is taking a lot of money from some of us 😅</title>
-      <link>https://x.com/rodri_shema/status/2130503389461233803</link>
-      <description>AI is taking a lot of money from some of us 😅</description>
-      <guid isPermaLink="false">https://x.com/rodri_shema/status/2130503389461233803</guid>
-      <pubDate>Wed, 09 Dec 2026 03:22:45 +0000</pubDate>
-    </item>
-    <item>
       <title>[gracefullyedfun]How did Grok train on Times Newsoaper articles? And why would it? Elon Musk created Grok specifically to remove biases from the New York Times from the AI analysis. 
 
 I remember it like it was yesterday. Musk was upset about indoctrinations generally. He set out to create an un-indoctrinated AI chatbot in order to provide facts and an alternate model and language structure sans the biases of leftist news outlets.
@@ -2978,6 +2878,13 @@ So then the “enemy material” is what was used, word for word, to train and i
 
 Can anyone explain this?</description>
       <guid isPermaLink="false">https://x.com/gracefullyedfun/status/2130503387800273058</guid>
+      <pubDate>Wed, 09 Dec 2026 03:22:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>[rodri_shema]AI is taking a lot of money from some of us 😅</title>
+      <link>https://x.com/rodri_shema/status/2130503389461233803</link>
+      <description>AI is taking a lot of money from some of us 😅</description>
+      <guid isPermaLink="false">https://x.com/rodri_shema/status/2130503389461233803</guid>
       <pubDate>Wed, 09 Dec 2026 03:22:45 +0000</pubDate>
     </item>
     <item>
@@ -3244,13 +3151,6 @@ future careers are likely to involve new roles shaped by the advancements in Art
       <pubDate>Thu, 10 Dec 2026 13:11:22 +0000</pubDate>
     </item>
     <item>
-      <title>[Polymarket]BREAKING: Thousands of AI-assisted cyberattacks have been carried out in recent months, far exceeding the number publicly disclosed. — Axios</title>
-      <link>https://x.com/Polymarket/status/2131017200790106413</link>
-      <description>BREAKING: Thousands of AI-assisted cyberattacks have been carried out in recent months, far exceeding the number publicly disclosed. — Axios</description>
-      <guid isPermaLink="false">https://x.com/Polymarket/status/2131017200790106413</guid>
-      <pubDate>Thu, 10 Dec 2026 13:24:27 +0000</pubDate>
-    </item>
-    <item>
       <title>[CvgCrypto]Added some $XANAI on BSC today.
 
 AI is huge right now, and @xanai_tech makes it way more private. You get 480+ AI models in one spot without sharing your identity with every company, plus onchain receipts.
@@ -3279,6 +3179,13 @@ X -https://t.co/V7hSwkxHzv
 
 Ca 0x1576f3999113abc1b45ce0c4417a06f625456402</description>
       <guid isPermaLink="false">https://x.com/CvgCrypto/status/2131017199733092843</guid>
+      <pubDate>Thu, 10 Dec 2026 13:24:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Polymarket]BREAKING: Thousands of AI-assisted cyberattacks have been carried out in recent months, far exceeding the number publicly disclosed. — Axios</title>
+      <link>https://x.com/Polymarket/status/2131017200790106413</link>
+      <description>BREAKING: Thousands of AI-assisted cyberattacks have been carried out in recent months, far exceeding the number publicly disclosed. — Axios</description>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2131017200790106413</guid>
       <pubDate>Thu, 10 Dec 2026 13:24:27 +0000</pubDate>
     </item>
     <item>
@@ -3605,17 +3512,17 @@ $250 x 4 Winners RT Comment Stake username picking Winners in 24 hours GL BBN �
       <pubDate>Sat, 12 Dec 2026 05:20:33 +0000</pubDate>
     </item>
     <item>
-      <title>[UsainBoo123]This video is trending nowadays</title>
-      <link>https://x.com/UsainBoo123/status/2131620203192598563</link>
-      <description>This video is trending nowadays</description>
-      <guid isPermaLink="false">https://x.com/UsainBoo123/status/2131620203192598563</guid>
-      <pubDate>Sat, 12 Dec 2026 05:20:34 +0000</pubDate>
-    </item>
-    <item>
       <title>[mojo360Kannada]PRAMOD MARAVANTHE | ನಿರೀಕ್ಷೆಗೂ ಮೀರಿ trending ಆದ 'ಇನ್ನೂನು ಬೇಕಾಗಿದೆ' ಗೀತೆ | Kannada mojo360</title>
       <link>https://x.com/mojo360Kannada/status/2131620201548730659</link>
       <description>PRAMOD MARAVANTHE | ನಿರೀಕ್ಷೆಗೂ ಮೀರಿ trending ಆದ 'ಇನ್ನೂನು ಬೇಕಾಗಿದೆ' ಗೀತೆ | Kannada mojo360</description>
       <guid isPermaLink="false">https://x.com/mojo360Kannada/status/2131620201548730659</guid>
+      <pubDate>Sat, 12 Dec 2026 05:20:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>[UsainBoo123]This video is trending nowadays</title>
+      <link>https://x.com/UsainBoo123/status/2131620203192598563</link>
+      <description>This video is trending nowadays</description>
+      <guid isPermaLink="false">https://x.com/UsainBoo123/status/2131620203192598563</guid>
       <pubDate>Sat, 12 Dec 2026 05:20:34 +0000</pubDate>
     </item>
     <item>
@@ -4541,6 +4448,17 @@ They’re just late every cycle.</description>
       <pubDate>Tue, 15 Dec 2026 12:26:29 +0000</pubDate>
     </item>
     <item>
+      <title>[OpenAI]However, computer use is still early.
+
+At OpenAI, 76% of weekly active users regularly used browser or computer use, compared to 15% at frontier firms and just 2% at typical firms.</title>
+      <link>https://x.com/OpenAI/status/2132901999847035082</link>
+      <description>However, computer use is still early.
+
+At OpenAI, 76% of weekly active users regularly used browser or computer use, compared to 15% at frontier firms and just 2% at typical firms.</description>
+      <guid isPermaLink="false">https://x.com/OpenAI/status/2132901999847035082</guid>
+      <pubDate>Tue, 15 Dec 2026 18:13:58 +0000</pubDate>
+    </item>
+    <item>
       <title>[OpenAI]What sets frontier firms apart from others?
 
 Their teams were 7× as likely as those at typical firms to regularly use AI agents for browser or computer use.
@@ -4553,17 +4471,6 @@ Their teams were 7× as likely as those at typical firms to regularly use AI age
 
 Our latest Enterprise Signals report explores how leading companies are using AI and how businesses can prepare for 2027:</description>
       <guid isPermaLink="false">https://x.com/OpenAI/status/2132901997800239446</guid>
-      <pubDate>Tue, 15 Dec 2026 18:13:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>[OpenAI]However, computer use is still early.
-
-At OpenAI, 76% of weekly active users regularly used browser or computer use, compared to 15% at frontier firms and just 2% at typical firms.</title>
-      <link>https://x.com/OpenAI/status/2132901999847035082</link>
-      <description>However, computer use is still early.
-
-At OpenAI, 76% of weekly active users regularly used browser or computer use, compared to 15% at frontier firms and just 2% at typical firms.</description>
-      <guid isPermaLink="false">https://x.com/OpenAI/status/2132901999847035082</guid>
       <pubDate>Tue, 15 Dec 2026 18:13:58 +0000</pubDate>
     </item>
     <item>
@@ -4676,17 +4583,6 @@ But workers were less optimistic than business owners that AI would have a posit
       <pubDate>Tue, 15 Dec 2026 23:43:16 +0000</pubDate>
     </item>
     <item>
-      <title>[AnthropicAI]Beliefs about AI also seem to shape people’s career plans.
-
-Students are becoming less likely to choose majors that lead to jobs in AI-exposed industries: enrollment in computing majors at four-year US colleges is down nearly 20% since its 2024 peak, while health and engineering have become more popular.</title>
-      <link>https://x.com/AnthropicAI/status/2132984872176157102</link>
-      <description>Beliefs about AI also seem to shape people’s career plans.
-
-Students are becoming less likely to choose majors that lead to jobs in AI-exposed industries: enrollment in computing majors at four-year US colleges is down nearly 20% since its 2024 peak, while health and engineering have become more popular.</description>
-      <guid isPermaLink="false">https://x.com/AnthropicAI/status/2132984872176157102</guid>
-      <pubDate>Tue, 15 Dec 2026 23:43:17 +0000</pubDate>
-    </item>
-    <item>
       <title>[AnthropicAI]These results suggest that the economic effects of AI are now being felt—though they remain largely beneath the surface.
 
 For more, read our full report: https://www.anthropic.com/research/economic-index-december-2026-report</title>
@@ -4695,6 +4591,17 @@ For more, read our full report: https://www.anthropic.com/research/economic-inde
 
 For more, read our full report: https://www.anthropic.com/research/economic-index-december-2026-report</description>
       <guid isPermaLink="false">https://x.com/AnthropicAI/status/2132984874864623960</guid>
+      <pubDate>Tue, 15 Dec 2026 23:43:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>[AnthropicAI]Beliefs about AI also seem to shape people’s career plans.
+
+Students are becoming less likely to choose majors that lead to jobs in AI-exposed industries: enrollment in computing majors at four-year US colleges is down nearly 20% since its 2024 peak, while health and engineering have become more popular.</title>
+      <link>https://x.com/AnthropicAI/status/2132984872176157102</link>
+      <description>Beliefs about AI also seem to shape people’s career plans.
+
+Students are becoming less likely to choose majors that lead to jobs in AI-exposed industries: enrollment in computing majors at four-year US colleges is down nearly 20% since its 2024 peak, while health and engineering have become more popular.</description>
+      <guid isPermaLink="false">https://x.com/AnthropicAI/status/2132984872176157102</guid>
       <pubDate>Tue, 15 Dec 2026 23:43:17 +0000</pubDate>
     </item>
     <item>
@@ -5306,11 +5213,128 @@ Brain. Build. Fleet. Company.</description>
       <pubDate>Sun, 27 Dec 2026 21:34:37 +0000</pubDate>
     </item>
     <item>
+      <title>[EricLDaugh]🚨 WOW! President Trump just truth nuked the Federal Reserve and calls for interest rates to CRASH: "The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy."
+
+"When they destroy our Wealth, and refuse to allow the Great Economic Engine, that over the last two years has been built, to not do the job for which it was intended, very bad things happen, and happen FAST. The United States of America should have THE LOWEST INTEREST RATE IN THE WORLD!"
+
+"Interest Expense is our Number One cost, higher than the Military, or anything else! With Switzerland at ZERO, only because we buy so much from them, and other countries near ZERO, the United States has to seriously look at its going forward Cost Structure. We should pay the lowest Interest Rates in the World because almost all of these countries that are paying a lower Interest Rate than us, are being substantially subsidized by the United States, and they are far less credit worthy."
+
+47 has said we lose HUNDREDS OF BILLIONS because of the Fed's decision alone.
+
+BE BOLD AND FIX IT! 🇺🇸</title>
+      <link>https://x.com/EricLDaugh/status/2137301232024694809</link>
+      <description>🚨 WOW! President Trump just truth nuked the Federal Reserve and calls for interest rates to CRASH: "The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy."
+
+"When they destroy our Wealth, and refuse to allow the Great Economic Engine, that over the last two years has been built, to not do the job for which it was intended, very bad things happen, and happen FAST. The United States of America should have THE LOWEST INTEREST RATE IN THE WORLD!"
+
+"Interest Expense is our Number One cost, higher than the Military, or anything else! With Switzerland at ZERO, only because we buy so much from them, and other countries near ZERO, the United States has to seriously look at its going forward Cost Structure. We should pay the lowest Interest Rates in the World because almost all of these countries that are paying a lower Interest Rate than us, are being substantially subsidized by the United States, and they are far less credit worthy."
+
+47 has said we lose HUNDREDS OF BILLIONS because of the Fed's decision alone.
+
+BE BOLD AND FIX IT! 🇺🇸</description>
+      <guid isPermaLink="false">https://x.com/EricLDaugh/status/2137301232024694809</guid>
+      <pubDate>Sun, 27 Dec 2026 21:34:57 +0000</pubDate>
+    </item>
+    <item>
       <title>[Polymarket]JUST IN: Trump calls the Federal Reserve America's "biggest and most dangerous enemy” — ahead of China &amp; Russia.</title>
       <link>https://x.com/Polymarket/status/2137305984938725620</link>
       <description>JUST IN: Trump calls the Federal Reserve America's "biggest and most dangerous enemy” — ahead of China &amp; Russia.</description>
       <guid isPermaLink="false">https://x.com/Polymarket/status/2137305984938725620</guid>
       <pubDate>Sun, 27 Dec 2026 21:53:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>[60Minutes]Under tightly controlled conditions, 60 Minutes went inside a BYD factory. The Chinese automaker is the world’s largest producer of EVs. The nearly 8,000-acre complex in Zhengzhou, China, employs more than 74,000 people and includes free dormitories, discounted dining, recreation centers and an internal train system.</title>
+      <link>https://x.com/60Minutes/status/2137348192941318626</link>
+      <description>Under tightly controlled conditions, 60 Minutes went inside a BYD factory. The Chinese automaker is the world’s largest producer of EVs. The nearly 8,000-acre complex in Zhengzhou, China, employs more than 74,000 people and includes free dormitories, discounted dining, recreation centers and an internal train system.</description>
+      <guid isPermaLink="false">https://x.com/60Minutes/status/2137348192941318626</guid>
+      <pubDate>Mon, 28 Dec 2026 00:41:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Polymarket]BREAKING: Canada demands a peaceful resolution to escalating tensions between the U.S. &amp; Cuba.</title>
+      <link>https://x.com/Polymarket/status/2137371389166223650</link>
+      <description>BREAKING: Canada demands a peaceful resolution to escalating tensions between the U.S. &amp; Cuba.</description>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2137371389166223650</guid>
+      <pubDate>Mon, 28 Dec 2026 02:13:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Polymarket]32% chance Cuba's leader gets Maduro'd. https://polymarket.com/event/cuba-leader-miguel-diaz-canel-in-us-custody-by-june-30?dub_id=H7gILUqAQJLXr6Ka</title>
+      <link>https://x.com/Polymarket/status/2137380195325690283</link>
+      <description>32% chance Cuba's leader gets Maduro'd. https://polymarket.com/event/cuba-leader-miguel-diaz-canel-in-us-custody-by-june-30?dub_id=H7gILUqAQJLXr6Ka</description>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2137380195325690283</guid>
+      <pubDate>Mon, 28 Dec 2026 02:48:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>[MeidasTouch]Thursday: Trump says he'll sign the bill keeping advanced AI chips from China.
+China threatens "resolute countermeasures."
+
+Sunday: Trump says he won't sign it.
+
+Not one member of Congress opposed this bill. Beijing did.</title>
+      <link>https://x.com/MeidasTouch/status/2137384514938618327</link>
+      <description>Thursday: Trump says he'll sign the bill keeping advanced AI chips from China.
+China threatens "resolute countermeasures."
+
+Sunday: Trump says he won't sign it.
+
+Not one member of Congress opposed this bill. Beijing did.</description>
+      <guid isPermaLink="false">https://x.com/MeidasTouch/status/2137384514938618327</guid>
+      <pubDate>Mon, 28 Dec 2026 03:05:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Polymarket]JUST IN: South Korea's Yonsei University suffers major cyberattack exposing sensitive student &amp; employee data, including bank account numbers &amp; national IDs.</title>
+      <link>https://x.com/Polymarket/status/2137388317251367245</link>
+      <description>JUST IN: South Korea's Yonsei University suffers major cyberattack exposing sensitive student &amp; employee data, including bank account numbers &amp; national IDs.</description>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2137388317251367245</guid>
+      <pubDate>Mon, 28 Dec 2026 03:21:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Polymarket]JUST IN: Former White House AI czar David Sacks warns Anthropic is "the riskiest superintelligence company" due to its massive unsupervised AI agent swarms.</title>
+      <link>https://x.com/Polymarket/status/2137389882351796720</link>
+      <description>JUST IN: Former White House AI czar David Sacks warns Anthropic is "the riskiest superintelligence company" due to its massive unsupervised AI agent swarms.</description>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2137389882351796720</guid>
+      <pubDate>Mon, 28 Dec 2026 03:27:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Polymarket]66% chance an AI safety bill is enacted by end of 2027. https://poly.market/4ynIfAg</title>
+      <link>https://x.com/Polymarket/status/2137390073356157262</link>
+      <description>66% chance an AI safety bill is enacted by end of 2027. https://poly.market/4ynIfAg</description>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2137390073356157262</guid>
+      <pubDate>Mon, 28 Dec 2026 03:27:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[justinsuntron]BitTorrent Claude 变强背后的男人</title>
+      <link>https://x.com/justinsuntron/status/2137398331106382194</link>
+      <description>BitTorrent Claude 变强背后的男人</description>
+      <guid isPermaLink="false">https://x.com/justinsuntron/status/2137398331106382194</guid>
+      <pubDate>Mon, 28 Dec 2026 04:00:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>[elonmusk]grok</title>
+      <link>https://x.com/elonmusk/status/2137399881270530067</link>
+      <description>grok</description>
+      <guid isPermaLink="false">https://x.com/elonmusk/status/2137399881270530067</guid>
+      <pubDate>Mon, 28 Dec 2026 04:06:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[elonmusk]😂</title>
+      <link>https://x.com/elonmusk/status/2137404050094305617</link>
+      <description>😂</description>
+      <guid isPermaLink="false">https://x.com/elonmusk/status/2137404050094305617</guid>
+      <pubDate>Mon, 28 Dec 2026 04:23:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Polymarket]BREAKING: Brazil extradites an alleged Russian spy wanted by the U.S. in exchange for the release of 6 Brazilian citizens detained in Russia.</title>
+      <link>https://x.com/Polymarket/status/2137404926456373489</link>
+      <description>BREAKING: Brazil extradites an alleged Russian spy wanted by the U.S. in exchange for the release of 6 Brazilian citizens detained in Russia.</description>
+      <guid isPermaLink="false">https://x.com/Polymarket/status/2137404926456373489</guid>
+      <pubDate>Mon, 28 Dec 2026 04:27:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[elonmusk]The speed of light guarantees a vast number of super intelligences</title>
+      <link>https://x.com/elonmusk/status/2137415621617082675</link>
+      <description>The speed of light guarantees a vast number of super intelligences</description>
+      <guid isPermaLink="false">https://x.com/elonmusk/status/2137415621617082675</guid>
+      <pubDate>Mon, 28 Dec 2026 05:09:30 +0000</pubDate>
     </item>
   </channel>
 </rss>
